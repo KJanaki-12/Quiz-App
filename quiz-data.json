@@ -1,0 +1,344 @@
+{
+  "sections": [
+    {
+      "sectionTitle": "general knowledge",
+      "questions": [
+        {
+          "questionType": "mcq",
+          "question": "Which is the largest city in India by population?",
+          "options": [
+            "Mumbai",
+            "Delhi",
+            "Kolkata",
+            "Chennai"
+          ],
+          "answer": "Mumbai"
+        },
+        {
+          "questionType": "text",
+          "question": "What is the capital city of India?",
+          "answer": "New Delhi"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Which ocean is named after a country?",
+          "options": [
+            "Atlantic Ocean",
+            "Pacific Ocean",
+            "Indian Ocean",
+            "Arctic Ocean"
+          ],
+          "answer": "Indian Ocean"
+        },
+        {
+          "questionType": "text",
+          "question": "Which planet is famously known as the Red Planet?",
+          "answer": "Mars"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Which is the longest river in the world?",
+          "options": [
+            "Amazon River",
+            "Nile River",
+            "Yangtze River",
+            "Mississippi River"
+          ],
+          "answer": "Nile River"
+        },
+        {
+          "questionType": "text",
+          "question": "Which is the largest animal on Earth?",
+          "answer": "Blue Whale"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Who wrote the national anthem of India, 'Jana Gana Mana'?",
+          "options": [
+            "Bankim Chandra Chatterjee",
+            "Rabindranath Tagore",
+            "Sarojini Naidu",
+            "Mahatma Gandhi"
+          ],
+          "answer": "Rabindranath Tagore"
+        },
+        {
+          "questionType": "text",
+          "question": "Which country is the largest by land area?",
+          "answer": "Russia"
+        },
+        {
+          "questionType": "mcq",
+          "question": "What is the primary currency used in Japan?",
+          "options": [
+            "Yuan",
+            "Won",
+            "Yen",
+            "Dollar"
+          ],
+          "answer": "Yen"
+        },
+        {
+          "questionType": "text",
+          "question": "Which gas do human beings breathe out most abundantly during respiration?",
+          "answer": "Carbon dioxide"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "science",
+      "questions": [
+        {
+          "questionType": "mcq",
+          "question": "What is the chemical symbol for water?",
+          "options": [
+            "CO2",
+            "H2O",
+            "NaCl",
+            "O2"
+          ],
+          "answer": "H2O"
+        },
+        {
+          "questionType": "text",
+          "question": "What pigment gives plants their green colour?",
+          "answer": "Chlorophyll"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Which gas is most abundant in Earth's atmosphere?",
+          "options": [
+            "Oxygen",
+            "Hydrogen",
+            "Nitrogen",
+            "Carbon Dioxide"
+          ],
+          "answer": "Nitrogen"
+        },
+        {
+          "questionType": "text",
+          "question": "What is the hardest natural substance found on Earth?",
+          "answer": "Diamond"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Which unit is used to measure electrical resistance?",
+          "options": [
+            "Volt",
+            "Ampere",
+            "Watt",
+            "Ohm"
+          ],
+          "answer": "Ohm"
+        },
+        {
+          "questionType": "text",
+          "question": "What force pulls objects toward the centre of the Earth?",
+          "answer": "Gravity"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Which human organ filters waste from the blood to produce urine?",
+          "options": [
+            "Heart",
+            "Liver",
+            "Kidneys",
+            "Lungs"
+          ],
+          "answer": "Kidneys"
+        },
+        {
+          "questionType": "text",
+          "question": "What is the core temperature of a healthy human body in degrees Celsius?",
+          "answer": "37"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Which part of the plant absorbs water and minerals from the soil?",
+          "options": [
+            "Stem",
+            "Leaf",
+            "Root",
+            "Flower"
+          ],
+          "answer": "Root"
+        },
+        {
+          "questionType": "text",
+          "question": "What type of energy is stored in a battery?",
+          "answer": "Chemical energy"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "mathematics",
+      "questions": [
+        {
+          "questionType": "mcq",
+          "question": "What is the square root of 144?",
+          "options": [
+            "10",
+            "11",
+            "12",
+            "14"
+          ],
+          "answer": "12"
+        },
+        {
+          "questionType": "text",
+          "question": "What is the value of 5 raised to the power of 3?",
+          "answer": "125"
+        },
+        {
+          "questionType": "mcq",
+          "question": "How many degrees are there in a straight angle?",
+          "options": [
+            "90",
+            "180",
+            "270",
+            "360"
+          ],
+          "answer": "180"
+        },
+        {
+          "questionType": "text",
+          "question": "Solve for x: 3x - 7 = 8.",
+          "answer": "5"
+        },
+        {
+          "questionType": "mcq",
+          "question": "What is the perimeter of a rectangle with length 8 cm and width 5 cm?",
+          "options": [
+            "13 cm",
+            "26 cm",
+            "40 cm",
+            "20 cm"
+          ],
+          "answer": "26 cm"
+        },
+        {
+          "questionType": "text",
+          "question": "What is the only even prime number?",
+          "answer": "2"
+        },
+        {
+          "questionType": "mcq",
+          "question": "If a triangle has sides of lengths 3, 4, and 5, what type of triangle is it?",
+          "options": [
+            "Equilateral",
+            "Isosceles",
+            "Right-angled",
+            "Scalene"
+          ],
+          "answer": "Right-angled"
+        },
+        {
+          "questionType": "text",
+          "question": "What is 15% of 200?",
+          "answer": "30"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Which of these numbers is divisible by 3?",
+          "options": [
+            "124",
+            "256",
+            "318",
+            "413"
+          ],
+          "answer": "318"
+        },
+        {
+          "questionType": "text",
+          "question": "What value do you get if you multiply any number by zero?",
+          "answer": "0"
+        }
+      ]
+    },
+    {
+      "sectionTitle": "indian history",
+      "questions": [
+        {
+          "questionType": "mcq",
+          "question": "In which year did India gain independence from British rule?",
+          "options": [
+            "1942",
+            "1945",
+            "1947",
+            "1950"
+          ],
+          "answer": "1947"
+        },
+        {
+          "questionType": "text",
+          "question": "Who was the first Prime Minister of independent India?",
+          "answer": "Jawaharlal Nehru"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Which Mughal Emperor built the Taj Mahal in Agra?",
+          "options": [
+            "Akbar",
+            "Jahangir",
+            "Shah Jahan",
+            "Aurangzeb"
+          ],
+          "answer": "Shah Jahan"
+        },
+        {
+          "questionType": "text",
+          "question": "Who is popularly known as the 'Father of the Nation' in India?",
+          "answer": "Mahatma Gandhi"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Which dynamic leader founded the Indian National Army (INA)?",
+          "options": [
+            "Subhas Chandra Bose",
+            "Bhagat Singh",
+            "Chandra Shekhar Azad",
+            "Lala Lajpat Rai"
+          ],
+          "answer": "Subhas Chandra Bose"
+        },
+        {
+          "questionType": "text",
+          "question": "In which city did the tragic Jallianwala Bagh massacre take place in 1919?",
+          "answer": "Amritsar"
+        },
+        {
+          "questionType": "mcq",
+          "question": "Who was the first prominent ruler of the ancient Maurya Empire?",
+          "options": [
+            "Ashoka",
+            "Chandragupta Maurya",
+            "Bindusara",
+            "Samudragupta"
+          ],
+          "answer": "Chandragupta Maurya"
+        },
+        {
+          "questionType": "text",
+          "question": "Which global spiritual movement did Swami Vivekananda establish in 1897?",
+          "answer": "Ramakrishna Mission"
+        },
+        {
+          "questionType": "mcq",
+          "question": "The historic Revolt of 1857 started from which military station?",
+          "options": [
+            "Meerut",
+            "Delhi",
+            "Barrackpore",
+            "Kanpur"
+          ],
+          "answer": "Meerut"
+        },
+        {
+          "questionType": "text",
+          "question": "Who was the principal architect and chairman of the Drafting Committee of the Indian Constitution?",
+          "answer": "B.R. Ambedkar"
+        }
+      ]
+    }
+  ]
+}
